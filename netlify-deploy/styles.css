@@ -127,3 +127,4 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
 .album-track img{height:78%;}
 .album{aspect-ratio:1/1;}
 .album-track img{border-radius:20px;}
+.music-toggle { position:fixed; right:16px; bottom:16px; z-index:90; border:1px solid var(--gold); border-radius:999px; padding:10px 16px; color:var(--cream); background:var(--deep); box-shadow:0 4px 14px rgba(0,0,0,.3); cursor:pointer; }

@@ -1,6 +1,17 @@
 const cover = document.getElementById("cover");
 const openButton = document.getElementById("openButton");
+const weddingMusic = document.getElementById("weddingMusic");
+const musicToggle = document.getElementById("musicToggle");
+function updateMusicButton(playing) {
+  musicToggle.textContent = playing ? "Tắt nhạc" : "Phát nhạc";
+  musicToggle.setAttribute("aria-pressed", String(playing));
+}
+musicToggle.addEventListener("click", () => {
+  if (weddingMusic.paused) weddingMusic.play().then(() => updateMusicButton(true)).catch(() => updateMusicButton(false));
+  else { weddingMusic.pause(); updateMusicButton(false); }
+});
 openButton.addEventListener("click", () => {
+  weddingMusic.play().then(() => updateMusicButton(true)).catch(() => updateMusicButton(false));
   cover.classList.add("open");
   setTimeout(() => cover.remove(), 900);
 });
