@@ -118,3 +118,4 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
 
 .hero-photo{transform:translateX(-50%) scale(.8);transform-origin:center bottom;}
 .album-track img{height:78%;}
+.album{aspect-ratio:10/9;}
