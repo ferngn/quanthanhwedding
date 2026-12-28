@@ -115,3 +115,6 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
   .weekday{font-size:11px;}
   .days span{font-size:12px;}
 }
+
+.hero-photo{transform:translateX(-50%) scale(.8);transform-origin:center bottom;}
+.album-track img{height:78%;}
