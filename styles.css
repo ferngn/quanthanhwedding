@@ -50,12 +50,14 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
   html,body{overflow-x:hidden;}
   .invitation{width:100%;overflow:hidden;}
   .cover{min-height:100dvh;}
-  .cover-card{min-height:100dvh;padding:24px 20px;}
-  .cover-hy{width:72px;height:72px;margin-bottom:14px;}
-  .cover h1{font-size:clamp(28px,9vw,34px);}
-  .cover-date{font-size:19px;}
-  .cover-invite{margin:16px 0 10px;}
-  .side-symbols{gap:24px;font-size:20px;}
+  .cover-card{min-height:100dvh;padding:clamp(28px,6vh,44px) 24px;}
+  .cover-hy{width:clamp(64px,18vw,76px);height:clamp(64px,18vw,76px);margin-bottom:16px;}
+  .cover h1{font-size:clamp(29px,8vw,35px);line-height:1.15;}
+  .cover-date{font-size:clamp(17px,5vw,20px);letter-spacing:.4px;}
+  .cover-invite{margin:20px 0 12px;}
+  .open-button{width:min(180px,70vw);height:50px;font-size:18px;}
+  .cover-phung,.cover-rong{width:min(150px,40vw);}
+  .side-symbols{top:50%;transform:translateY(-50%);gap:clamp(18px,5vh,28px);font-size:clamp(16px,5vw,20px);}
   .side-symbols.left{left:6px;}
   .side-symbols.right{right:6px;}
   .hero{height:clamp(560px,150vw,650px);}
