@@ -12,8 +12,9 @@ button,input,textarea,select { font-family:inherit; }
 .cover-card:before,.cover-card:after { content:""; position:absolute; top:0; bottom:0; width:1px; background:rgba(255,220,175,.08); }
 .cover-card:before { left:15%; }.cover-card:after { right:15%; }
 .cover-hy { width:82px; height:82px; border-radius:50%; background:#b84a3e; padding:8px; margin-bottom:18px; filter:sepia(.15); }
-.cover h1 { margin:0; font-size:36px; line-height:1.25; font-weight:400; text-shadow:0 2px 2px rgba(0,0,0,.2); }
-.cover h1 span { display:block; font-size:22px; margin:2px; }
+.cover h1 { display:flex; flex-direction:column; align-items:center; margin:0; font-size:36px; line-height:1.25; font-weight:400; text-shadow:0 2px 2px rgba(0,0,0,.2); }
+.cover h1 .cover-name { display:block; font-size:1em; line-height:1.1; white-space:nowrap; }
+.cover h1 .cover-amp { display:block; font-size:.78em; line-height:1; margin:4px 0; }
 .cover-flower { color:#d79a67; margin:10px 0 8px; font-size:24px; }
 .cover-date { margin:0; font-size:21px; }.cover-invite { font-size:17px; margin:24px 0 12px; }
 .open-button { border:0; border-radius:999px; background:linear-gradient(135deg,#f1c69b,#fff1c7); color:#4c1010; width:170px; height:54px; font-size:19px; font-weight:700; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.22); }
@@ -53,7 +54,7 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
   .cover-card{width:min(calc(100% - 32px),420px);min-height:0;padding:clamp(32px,6vh,44px) 22px;border:1px solid rgba(241,196,124,.48);border-radius:26px;background:linear-gradient(145deg,rgba(255,235,205,.12),rgba(70,8,11,.34));box-shadow:0 14px 36px rgba(28,0,0,.35),inset 0 1px 0 rgba(255,235,205,.16);}
   .cover-card:before,.cover-card:after{top:14px;bottom:14px;}
   .cover-hy{width:clamp(64px,18vw,76px);height:clamp(64px,18vw,76px);margin-bottom:16px;}
-  .cover h1{font-size:clamp(29px,8vw,35px);line-height:1.15;}
+  .cover h1{font-size:clamp(25px,7.6vw,33px);line-height:1.1;}
   .cover-date{font-size:clamp(17px,5vw,20px);letter-spacing:.4px;}
   .cover-invite{margin:20px 0 12px;}
   .open-button{width:min(180px,70vw);height:50px;font-size:18px;}
