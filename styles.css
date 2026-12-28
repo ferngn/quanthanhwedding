@@ -83,7 +83,7 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
   .date-card{width:min(200px,82%);}
   .calendar{width:100%;padding:12px 8px;}
   .location{padding:34px 16px 42px;}
-  .location-maps{grid-template-columns:1fr;gap:28px;}
+  .location-maps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
   .map{height:190px;}
   .direction{width:min(180px,100%);}
   .guestbook{padding:34px 16px 40px;}
