@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mạnh Quân &amp; Thanh Thanh | Chung Đôi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cover" id="cover">
+    <div class="side-symbols left"><span>囍</span><span>囍</span><span>囍</span><span>囍</span></div>
+    <div class="side-symbols right"><span>囍</span><span>囍</span><span>囍</span><span>囍</span></div>
+    <div class="cover-card">
+      <img class="cover-phung" src="assets/phung.webp" alt="">
+      <img class="cover-rong" src="assets/rong.webp" alt="">
+      <img class="cover-hy" src="assets/chu-hy.webp" alt="囍">
+      <h1>Mạnh Quân <span>&amp;</span><br>Thanh Thanh</h1>
+      <div class="cover-flower">❦</div>
+      <p class="cover-date">16 tháng 01, 2027</p>
+      <p class="cover-invite">Thân Mời</p>
+      <button class="open-button" id="openButton" type="button">Mở thiệp</button>
+    </div>
+  </div>
+
+  <main class="invitation" id="invitation">
+    <section class="hero">
+      <div class="hero-couple">
+        <span>Mạnh Quân</span>
+        <img src="assets/chu-hy.webp" alt="囍">
+        <span>Thanh Thanh</span>
+      </div>
+      <img class="hero-photo" src="assets/photo1.jpg" alt="Mạnh Quân và Thanh Thanh">
+      <img class="hero-bracket top" src="assets/chim-en.webp" alt="">
+      <img class="hero-bracket bottom" src="assets/chim-en.webp" alt="">
+    </section>
+
+    <section class="details red-section">
+      <h2>THÔNG TIN LỄ CƯỚI</h2>
+      <div class="family-grid">
+        <article>
+          <h3>Ông Bà</h3>
+          <p>Nguyễn Trường Sơn</p>
+          <p>Lò Thị Hương</p>
+          <small>Thuý Lai, xã Thạch Thất, Hà Nội</small>
+        </article>
+        <article>
+          <h3>Ông Bà</h3>
+          <p>Phí Văn Chính</p>
+          <p>Vũ Thị Thảo</p>
+          <small>Thôn 1 Hương Ngải, xã Tây Phương, Hà Nội</small>
+        </article>
+      </div>
+      <p class="announcement">TRÂN TRỌNG BÁO TIN LỄ THÀNH HÔN CỦA CON CHÚNG TÔI</p>
+      <div class="names">
+        <article>
+          <h3>Nguyễn Mạnh Quân</h3>
+          <p>MẠNH QUÂN</p>
+        </article>
+        <b>&amp;</b>
+        <article>
+          <h3>Phí Thị Thanh</h3>
+          <p>THANH THANH</p>
+        </article>
+      </div>
+
+      <div class="album-wrap">
+        <h2>Album Ảnh</h2>
+        <div class="album" id="album">
+          <button class="album-nav album-prev" id="albumPrev" type="button" aria-label="Ảnh trước">‹</button>
+          <div class="album-track" id="albumTrack"></div>
+          <button class="album-nav album-next" id="albumNext" type="button" aria-label="Ảnh tiếp theo">›</button>
+          <span class="album-count" id="albumCount">1 / 10</span>
+        </div>
+      </div>
+
+      <div class="party">
+        <h2>THÔNG TIN TIỆC CƯỚI</h2>
+        <h3>Tiệc cưới sẽ diễn ra vào lúc:</h3>
+        <p class="time">16:30</p>
+        <div class="date-card">
+          <span>THỨ BẢY</span>
+          <strong>16</strong>
+          <span>THÁNG 01</span>
+        </div>
+        <p class="lunar">(Tức ngày 9 tháng 12 năm Bính Ngọ)</p>
+        <div class="countdown">
+          <h3>Cùng đếm ngược</h3>
+          <p id="countdown">18 ngày 21 giờ 2 phút 38 giây</p>
+        </div>
+        <div class="calendar">
+          <h3>Tháng 01 / 2027</h3>
+          <div class="weekday">T2 T3 T4 T5 T6 T7 CN</div>
+          <div class="days" id="calendarDays"></div>
+        </div>
+        <a class="outline-button" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Đám%20cưới%20Nguyễn%20Mạnh%20Quân%20&%20Phí%20Thị%20Thanh&dates=20270116T093000Z/20270116T113000Z&ctz=Asia/Ho_Chi_Minh" target="_blank">Thêm vào lịch</a>
+        <button class="solid-button" id="rsvpButton" type="button">XÁC NHẬN THAM DỰ</button>
+      </div>
+    </section>
+
+    <section class="location red-section">
+      <h2>Tiệc cưới sẽ tổ chức tại</h2>
+      <div class="location-maps">
+        <article class="location-map-card">
+          <h3>Địa điểm nhà trai</h3>
+                    <div class="map"><iframe src="https://www.google.com/maps?q=%C4%90%E1%BB%91i%20di%E1%BB%87n%2040%2C%20Th%C3%BAy%20Lai%2C%20Th%E1%BA%A1ch%20Th%E1%BA%A5t%2C%20H%C3%A0%20N%E1%BB%99i&output=embed" title="Bản đồ địa điểm nhà trai" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <a class="direction" href="https://maps.app.goo.gl/QagK6RDjyt6VNPrW9?g_st=ic" target="_blank" rel="noopener noreferrer">🧭 Chỉ đường</a>
+        </article>
+        <article class="location-map-card">
+          <h3>Địa điểm nhà gái</h3>
+                    <div class="map"><iframe src="https://www.google.com/maps?q=21.0627334%2C105.5978789&output=embed" title="Bản đồ địa điểm nhà gái" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <a class="direction" href="https://maps.app.goo.gl/hES6xTioixYmDbs6A?g_st=ic" target="_blank" rel="noopener noreferrer">🧭 Chỉ đường</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="guestbook red-section">
+      <h2>Sổ lưu bút</h2>
+      <div class="guest-form">
+        <input id="guestName" type="text" placeholder="Nhập tên*">
+        <textarea id="guestMessage" placeholder="Nhập lời chúc*"></textarea>
+        <button type="button" id="wishButton">🪄</button>
+        <button type="button" id="sendWish">GỬI LỜI CHÚC</button>
+      </div>
+      <div id="wishList"><p>Chưa có lời chúc nào. Hãy là người đầu tiên!</p></div>
+    </section>
+
+    <section class="gifts red-section">
+      <h2>Hộp Quà Mừng</h2>
+      <div class="gift-grid">
+        <article>
+          <h3>Chú Rể - NGUYEN MANH QUAN</h3>
+          <img src="assets/qr-groom.png" alt="QR chú rể">
+          <p>MBBank</p><b>668868682001</b><p>NGUYEN MANH QUAN</p>
+          <button type="button" onclick="downloadImage('assets/qr-groom.png','qr-chu-re.png')">Lưu QR</button>
+        </article>
+        <article>
+          <h3>Cô Dâu - PHI THI THANH</h3>
+          <img src="assets/qr-bride.png" alt="QR cô dâu">
+          <p>Techcombank</p><b>6002112002</b><p>PHI THI THANH</p>
+          <button type="button" onclick="downloadImage('assets/qr-bride.png','qr-co-dau.png')">Lưu QR</button>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!</p>
+      <a href="#">♡ chungdoi.com</a>
+    </footer>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button">×</button>
+      <h2>XÁC NHẬN THAM DỰ</h2>
+      <input type="text" placeholder="Tên của bạn*">
+      <select><option>Tôi sẽ tham dự</option><option>Tôi bận mất rồi</option></select>
+      <textarea placeholder="Lời nhắn"></textarea>
+      <button class="solid-button" type="button" id="confirmRsvp">GỬI XÁC NHẬN</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
