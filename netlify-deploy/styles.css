@@ -8,13 +8,13 @@ button,input,textarea,select { font-family:inherit; }
 .cover { position:fixed; inset:0; z-index:100; display:grid; place-items:center; min-height:100vh; background:
   radial-gradient(circle at 50% 20%,rgba(255,255,255,.05),transparent 28%), repeating-linear-gradient(45deg,rgba(255,255,255,.012) 0 2px,transparent 2px 5px), #771718; transition:.9s ease; overflow:hidden; }
 .cover.open { opacity:0; transform:scale(1.04); pointer-events:none; }
-.cover-card { position:relative; width:min(100%,520px); min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.cover-card { position:relative; width:min(100%,520px); min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#f2d18a; }
 .cover-card:before,.cover-card:after { content:""; position:absolute; top:0; bottom:0; width:1px; background:rgba(255,220,175,.08); }
 .cover-card:before { left:15%; }.cover-card:after { right:15%; }
 .cover-hy { width:82px; height:82px; border-radius:50%; background:#b84a3e; padding:8px; margin-bottom:18px; filter:sepia(.15); }
-.cover h1 { display:flex; flex-direction:column; align-items:center; margin:0; font-size:36px; line-height:1.25; font-weight:400; text-shadow:0 2px 2px rgba(0,0,0,.2); }
-.cover h1 .cover-name { display:block; font-size:1em; line-height:1.1; white-space:nowrap; }
-.cover h1 .cover-amp { display:block; font-size:.78em; line-height:1; margin:4px 0; }
+.cover h1 { display:flex; flex-direction:column; align-items:center; margin:0; font-family:"Lora","EBGaramond",serif; font-size:36px; line-height:1.25; font-weight:400; color:#f6d998; text-shadow:0 2px 4px rgba(0,0,0,.28),0 0 14px rgba(241,196,124,.18); }
+.cover h1 .cover-name { display:block; font-size:1em; line-height:1.1; letter-spacing:.01em; white-space:nowrap; }
+.cover h1 .cover-amp { display:block; font-family:"Pattaya","Lora",serif; font-size:.86em; line-height:1; margin:4px 0; color:#f2c777; }
 .cover-flower { color:#d79a67; margin:10px 0 8px; font-size:24px; }
 .cover-date { margin:0; font-size:21px; }.cover-invite { font-size:17px; margin:24px 0 12px; }
 .open-button { border:0; border-radius:999px; background:linear-gradient(135deg,#f1c69b,#fff1c7); color:#4c1010; width:170px; height:54px; font-size:19px; font-weight:700; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.22); }
