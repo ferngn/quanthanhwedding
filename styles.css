@@ -125,4 +125,5 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
 }
 
 .album-track img{height:78%;}
-.album{aspect-ratio:10/9;}
+.album{aspect-ratio:1/1;}
+.album-track img{border-radius:20px;}
