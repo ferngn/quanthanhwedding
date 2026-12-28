@@ -1,7 +1,7 @@
 @font-face { font-family: "Lora"; src: url("assets/Lora.ttf"); }
 @font-face { font-family: "EBGaramond"; src: url("assets/EBGaramond.ttf"); }
 @font-face { font-family: "Pattaya"; src: url("assets/Pattaya.woff"); }
-:root { --red:#8f1719; --deep:#671214; --gold:#f1c47c; --gold-soft:#e8d3ae; --gold-button:#d9b677; --cream:#fff8e9; --outside:#421010; --cover:#771718; }
+:root { --red:#741217; --deep:#4e0d11; --gold:#f1c47c; --gold-soft:#e8d3ae; --gold-button:#d9b677; --cream:#fff8e9; --outside:#2b090b; --cover:#5b1014; }
 * { box-sizing:border-box; }
 html,body { margin:0; min-height:100%; background:var(--outside); color:var(--cream); font-family:"EBGaramond","Times New Roman",serif; }
 button,input,textarea,select { font-family:inherit; }
@@ -54,7 +54,7 @@ footer { padding:30px 20px 12px; text-align:center; font-size:14px; }.footer p {
   html,body{overflow-x:hidden;}
   .invitation{width:100%;overflow:hidden;}
   .cover{min-height:100dvh;}
-  .cover-card{width:min(calc(100% - 32px),420px);min-height:0;padding:clamp(32px,6vh,44px) 22px;border:1px solid rgba(241,196,124,.35);border-radius:26px;background:linear-gradient(145deg,rgba(241,196,124,.035),rgba(103,18,20,.42));box-shadow:0 14px 36px rgba(28,0,0,.42),inset 0 1px 0 rgba(241,196,124,.08);}
+  .cover-card{width:min(calc(100% - 32px),420px);min-height:0;padding:clamp(32px,6vh,44px) 22px;border:1px solid rgba(241,196,124,.3);border-radius:26px;background:linear-gradient(145deg,rgba(241,196,124,.02),rgba(78,13,17,.6));box-shadow:0 14px 36px rgba(18,0,0,.5),inset 0 1px 0 rgba(241,196,124,.06);}
   .cover-card:before,.cover-card:after{top:14px;bottom:14px;}
   .cover-hy{width:clamp(64px,18vw,76px);height:clamp(64px,18vw,76px);margin-bottom:16px;}
   .cover h1{font-size:clamp(25px,7.6vw,33px);line-height:1.1;}
